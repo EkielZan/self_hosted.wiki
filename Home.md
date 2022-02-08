@@ -33,11 +33,6 @@ In addition to those containerised services, here is a list of other services in
 - Webmin : [Link](https://webmin.com/)
 - Transmission : [Link](https://transmissionbt.com/)
 
-### TODO
-
-    - Do a nice README
-    - Migrate Vaulwarden outside homeassistant
-
 ## Thanks
 
 Thanks to https://technotim.live/ and their amazing videos.
