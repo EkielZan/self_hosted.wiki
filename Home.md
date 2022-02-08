@@ -1,1 +1,1 @@
-Welcome to the self_hosted wiki!
+Welcome to my self hosted homelab wiki!
