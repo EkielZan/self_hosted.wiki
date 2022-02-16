@@ -36,3 +36,5 @@ In addition to those containerised services, here is a list of other services in
 ## Thanks
 
 Thanks to Technotim [link](https://technotim.live/) and their amazing videos that inspired and enlightened me.
+
+Thanks to Linuxserver.io [Link](https://www.linuxserver.io/) and their amazing images and their work on those.
