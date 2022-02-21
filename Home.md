@@ -13,7 +13,7 @@ Here are the actual list of the self hosted services
  - Nginx Proxy Manager : [Link](https://nginxproxymanager.com/)
  - Plex : [Link](https://www.plex.tv/)
  - Portainer : [Link](https://www.portainer.io/)
- - Pydio : [Link](https://pydio.com/fr)
+ - FileBrowser : [Link](https://filebrowser.org/)
  - Tautulli : [Link](https://tautulli.com/)
  - Some Torrents Applications
    - Prowlarr, Radarr, Sonarr, Lidarr : [Link](https://wiki.servarr.com/)
