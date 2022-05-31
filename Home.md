@@ -40,3 +40,5 @@ In addition to those containerised services, here is a list of other services in
 Thanks to [Technotim](https://technotim.live/) and their amazing videos that inspired and enlightened me.
 
 Thanks to [Linuxserver.io ](https://www.linuxserver.io/) and their amazing images and their work on those.
+
+Thanks to [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) for their amazing list of apps.
