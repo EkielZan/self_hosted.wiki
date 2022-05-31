@@ -24,7 +24,6 @@ Here are the actual list of the self hosted services
  - Tautulli : [Link](https://tautulli.com/)
  - Uptime Kuma : [Link](https://github.com/louislam/uptime-kuma)
  - Vaultwarden : [Link](https://wiki-tech.io/SelfHosted/Bitwarden)
- - VS Code server : [Link](https://github.com/coder/code-server)
  - Wireguard (wg-easy) : [Link](https://github.com/WeeJeWel/wg-easy)
 
 In addition to those containerised services, here is a list of other services installed on my homelab servers (Some are docker service w/out docker-compose):
